@@ -1,0 +1,17 @@
+run: node src/server.js
+seed: node src/seed.js
+test: node src/test.js
+base_url: http://localhost:3000
+endpoints:
+  - POST /widgets
+  - GET /widgets
+  - GET /widgets/:id
+  - PUT /widgets/:id
+  - DELETE /widgets/:id
+  - GET /widgets/:id/embed
+  - GET /config/:widgetId
+  - GET /widget.js
+  - POST /submissions/:widgetId
+  - GET /dashboard/submissions
+  - GET /dashboard/stats
+  - GET /health
